@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary-brand: #07282E;
+  --color-sage-brand: #849E92;
+  --color-accent-brand: #F0B37E;
+  --color-sidebar-active: #FBE6C9;
+  --color-sidebar-border: #F0B37E;
+  --color-border-brand: #E0E7FF;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4B5563;
+  --color-card-bg: #FFFFFF;
+  --color-page-bg: #F4F7F8;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F4F7F8] text-text-primary font-sans antialiased;
+  }
+}
+
+.enterprise-card {
+  @apply bg-card-bg border border-slate-200 rounded-sm shadow-sm;
+}
+
+.enterprise-table {
+  @apply w-full border-collapse text-left;
+}
+
+.enterprise-table th {
+  @apply sticky top-0 z-10 bg-sage-brand text-white text-[11px] uppercase font-bold tracking-widest p-3 border-r border-white/10 last:border-none;
+}
+
+.enterprise-table td {
+  @apply p-3 border-b border-slate-100 text-[12px] bg-white hover:bg-slate-50 transition-colors;
+}
+
+.enterprise-button-primary {
+  @apply bg-[#0a1e27] text-white px-4 py-2 rounded shadow-sm text-xs font-bold hover:bg-black transition-all flex items-center gap-2;
+}
+
+.enterprise-button-secondary {
+  @apply border border-slate-300 bg-white text-slate-700 px-4 py-2 rounded text-xs font-bold hover:bg-slate-50 transition-colors;
+}
+
+.enterprise-button-danger {
+  @apply bg-[#fce8e8] border border-red-500 text-red-500 px-4 py-2 rounded text-xs font-bold hover:bg-red-50 transition-colors;
+}
+
+.label-muted {
+  @apply text-[10px] text-text-secondary font-semibold uppercase tracking-wider;
+}
+
+.section-title {
+  @apply text-sm font-medium text-text-primary;
+}
+
+.page-title {
+  @apply text-lg font-semibold text-text-primary;
+}
